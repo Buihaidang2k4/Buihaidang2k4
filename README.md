@@ -50,23 +50,6 @@
 
 <br/>
 
-<img src="./assets/h-tech.svg" width="100%" alt="mỗi công nghệ làm gì" />
-
-<div align="center">
-
-<img src="./assets/t-java.svg" width="49%" alt="java" />
-<img src="./assets/t-spring.svg" width="49%" alt="spring" />
-<img src="./assets/t-postgres.svg" width="49%" alt="postgres" />
-<img src="./assets/t-redis.svg" width="49%" alt="redis" />
-<img src="./assets/t-kafka.svg" width="49%" alt="kafka" />
-<img src="./assets/t-docker.svg" width="49%" alt="docker" />
-<img src="./assets/t-vue.svg" width="49%" alt="vue" />
-<img src="./assets/t-git.svg" width="49%" alt="git" />
-
-</div>
-
-<br/>
-
 <img src="./assets/h-flow.svg" width="100%" alt="đường đi của một request" />
 
 <img src="./assets/flow.svg" width="100%" alt="Browser, API Gateway, Spring Boot, Redis, PostgreSQL, Kafka" />
@@ -83,13 +66,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Buihaidang2k4&theme=github_dark" alt="profile details" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Biểu đồ đóng góp 3D" />
+</picture>
 
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Buihaidang2k4&theme=github_dark" alt="stats" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Buihaidang2k4&theme=github_dark" alt="repos per language" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Buihaidang2k4&theme=github_dark" alt="most commit language" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Buihaidang2k4&background=0d1117&border=30363d&ring=3fdc7f&fire=ffa657&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=3fdc7f&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/snake-dark.svg" />
+  <img src="./profile-3d-contrib/snake.svg" width="100%" alt="Rắn ăn contribution" />
+</picture>
 
 </div>
 
