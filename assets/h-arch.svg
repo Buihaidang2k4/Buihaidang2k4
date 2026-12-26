@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="docker compose ps - kiến trúc microservices">
+<style>text{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace;white-space:pre}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.ln{animation:in .35s ease-out backwards}
+@keyframes in{from{opacity:0;transform:translateX(-10px)}}
+.flow{stroke-dasharray:6 10;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="1200" height="76" rx="12" fill="#0d1117" stroke="#30363d" /><rect x="0" y="0" width="8" height="76" rx="3" fill="#3fdc7f" stroke="none" /><text x="36" y="48" font-size="26" xml:space="preserve" ><tspan fill="#8b949e">04  </tspan><tspan fill="#3fdc7f">dang@dev</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">docker compose ps</tspan></text><text x="1170" y="47" fill="#8b949e" font-size="20" text-anchor="end">// kiến trúc microservices</text>
+</svg>
